@@ -1,6 +1,6 @@
 Welcome to the homework wiki!
 
-### [blast.py]
+### blast.py
 
 [blast.py] is created for blasting nuclotide sequences. it automizes blasting process but does not save time because this code is made based on NCBI blast web searching. 
 ***
