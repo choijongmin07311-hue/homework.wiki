@@ -28,5 +28,5 @@ or
 
 $ python blast.py [sequences].csv --output_csv [results].csv
 
-We can change [sequences] for the filename you want to run and [results] for the filename you want to use for the result file.
+We can change [sequences] to the filename you want to run and [results] to the filename you want to use for the result file.
 
