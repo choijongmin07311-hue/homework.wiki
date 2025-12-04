@@ -45,3 +45,7 @@ $ python hw1.py <your_image_file_name>
 We can get 3 pictures: original image, mean-based filtered image, median-based filtered image
 
 ***
+### hw2-1.py
+This is a convolution filter for time series data. first filter is a differencing filter and second filter is average filter.
+
+$ python3 hw2-1.py example.csv
