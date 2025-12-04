@@ -35,6 +35,6 @@ It just make two vectors(y_true, y_pred) and make confusion matrix result based 
 
 ***
 ### hw1.py
-I made it for filtering image. This code calculates average  
+I made it for filtering image. This code calculates mean and median value of image data. And filter the image if value
 We can run it with\
 $ python hw1.py <your_image_file_name>
