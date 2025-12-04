@@ -29,11 +29,12 @@ or
 $ python blast.py [sequences].csv --output_csv [results].csv
 
 We can change [sequences] to the filename you want to run and [results] to the filename you want to use for the result file.
-
 ***
-
-
-
 ### confusion matrix.py
 It just make two vectors(y_true, y_pred) and make confusion matrix result based on the vectors. I made it to use confusion matrix system later...
 
+***
+### hw1.py
+I made it for filtering image. This code calculates average  
+We can run it with\
+$ python hw1.py <your_image_file_name>
