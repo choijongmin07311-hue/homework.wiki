@@ -34,8 +34,8 @@ $ python blast_fasta.py your_sequences.fasta --output_csv my_results.csv
 
 ***
 ### blast_version2.py
-
-$
+$ python blast_fasta.py [your_sequences].fasta
+$ python blast_fasta.py your_sequences.csv 
 ***
 
 ### confusion matrix.py
